@@ -1,103 +1,183 @@
 # My Daily Tasks
 
-**A simple, organized, and practical task management app for everyday productivity.**
+**A simple and organized way to manage your everyday work.**
 
-My Daily Tasks is an Android productivity application designed to make daily planning and task management easier. It provides a central place to organize tasks, manage priorities, keep track of deadlines, and build a more consistent daily routine.
+My Daily Tasks is an Android task management application built to make everyday planning easier and more organized. It provides a central place to create tasks, manage priorities, set reminders, and keep track of daily progress.
 
-The goal of this project is straightforward: help users stay organized, understand what needs to be done, and make better use of their time without unnecessary complexity.
-
-## Overview
-
-Managing multiple tasks, deadlines, personal goals, and daily responsibilities can quickly become difficult. My Daily Tasks brings these activities together in one application, allowing users to plan their day, track progress, and stay focused on important work.
-
-Whether you are a student managing assignments, someone organizing personal responsibilities, or a person trying to maintain a productive routine, the app is designed to support your everyday workflow.
-
-## Features
-
-### 1. Task Management
-- Create and organize daily tasks.
-- Edit task details whenever plans change.
-- Mark tasks as completed.
-- Delete tasks that are no longer needed.
-- Keep daily responsibilities organized in one place.
-
-### 2. Priority Management
-- Assign priorities to tasks.
-- Identify important responsibilities.
-- Organize work based on urgency and importance.
-
-### 3. Due Dates and Reminders
-- Set due dates for tasks.
-- Schedule reminders to stay aware of upcoming responsibilities.
-- Manage reminder settings.
-- Receive notifications for scheduled tasks, subject to Android notification and alarm permissions.
-
-### 4. Categories and Subtasks
-- Organize tasks into meaningful categories.
-- Break larger tasks into smaller steps.
-- Track individual subtasks to make complex work easier to manage.
-
-### 5. Focus Mode and Pomodoro
-- Use focused work sessions to concentrate on individual tasks.
-- Take breaks between work sessions.
-- Structure work periods with a Pomodoro-style workflow.
-
-### 6. Daily Progress
-- Keep track of completed and pending tasks.
-- Review daily productivity.
-- Understand how much work has been completed.
-
-### 7. Productivity Dashboard
-- View task-related progress in one place.
-- Monitor productivity through visual summaries and charts.
-- Get a clearer picture of daily and overall task completion.
-
-### 8. Quotes and Motivation
-- Display motivational quotes to encourage consistency.
-- Keep productivity and personal goals in focus.
-
-### 9. User Interface
-- Minimal and organized interface.
-- Dark and light appearance support.
-- A design focused on readability and ease of use.
-- Navigation intended to keep common actions accessible.
-
-## Who Is This App For?
-
-My Daily Tasks is intended for people who want a straightforward way to manage everyday responsibilities, including:
-
-- Students managing assignments, study sessions, and deadlines.
-- Professionals organizing work and personal tasks.
-- Individuals building consistent daily routines.
-- Anyone who wants a clearer overview of their responsibilities.
-
-## Project Goals
-
-This project focuses on building a practical Android application with an emphasis on usability, reliable task management, and a maintainable codebase.
-
-The main goals are:
-
-- Make task creation and organization simple.
-- Provide dependable reminder functionality.
-- Help users manage time and priorities.
-- Encourage consistent productivity habits.
-- Keep the interface clean and easy to understand.
-- Maintain a reliable foundation for future improvements.
-
-## Development
-
-My Daily Tasks is an Android application project. Its development focuses on Android application architecture, task management, notification scheduling, local data handling, and a responsive user experience.
-
-**Technologies:** Add the exact technologies and libraries used in the project here, such as Kotlin, Android SDK, Jetpack Compose or XML, Room, WorkManager, and Gradle, as applicable.
-
-## Project Status
-
-This project is under active development. Improvements, bug fixes, and refinements are part of the development process. The priority is to make the existing features work reliably while keeping the application consistent and easy to use.
-
-## Feedback and Contributions
-
-Suggestions, bug reports, and constructive feedback are welcome. If you find an issue or have an idea that could improve the application, feel free to open an issue in the repository.
+The goal of this project is straightforward: make it easier to stay organized, focus on important work, and build a consistent daily routine without unnecessary complexity.
 
 ---
 
-**My Daily Tasks — Plan your day. Stay organized. Keep moving forward.**
+## Overview
+
+Managing daily responsibilities can become difficult when tasks, deadlines, and personal goals are scattered across different places.
+
+My Daily Tasks brings these activities together in one application. Whether you are planning your study schedule, organizing personal responsibilities, or keeping track of everyday work, the app is designed to help you manage everything in a structured way.
+
+The interface focuses on clarity and usability, keeping essential task-management features easy to access.
+
+## Features
+
+### Task Management
+- Create and manage daily tasks.
+- Edit existing tasks whenever plans change.
+- Mark tasks as completed.
+- Organize tasks based on their priorities.
+- Set due dates for important tasks.
+- Break larger tasks into smaller subtasks.
+- Group tasks using categories.
+
+### Reminders and Notifications
+- Set reminders for scheduled tasks.
+- Receive notifications for upcoming tasks.
+- Manage task reminder settings.
+- Stay aware of important deadlines.
+
+### Focus Mode
+- Use a Pomodoro-style focus timer.
+- Organize work into focused sessions.
+- Take breaks between sessions.
+- Build a more structured working routine.
+
+### Dashboard and Progress
+- View an overview of daily activities.
+- Keep track of completed and pending tasks.
+- Monitor productivity progress.
+- Get a clearer picture of your daily workload.
+
+### Daily Motivation
+- Display motivational quotes.
+- Encourage consistency and productive habits.
+- Make everyday planning more engaging.
+
+### User Interface
+- Clean and minimal interface.
+- Dark and light theme support, where available.
+- Simple navigation.
+- Designed with everyday usability in mind.
+
+---
+
+## Who Is It For?
+
+My Daily Tasks is intended for people who want a straightforward way to organize their everyday responsibilities.
+
+It can be useful for:
+
+- **Students** — managing study plans, assignments, and deadlines.
+- **Professionals** — organizing work-related responsibilities.
+- **Personal planners** — keeping track of everyday activities.
+- **Productivity enthusiasts** — building consistent routines and improving focus.
+
+## Screenshots
+
+Screenshots will be added here.
+
+<!-- Add your screenshots in a folder named screenshots and update the image paths below. -->
+
+<!--
+![Home Screen](screenshots/home.png)
+![Task Management](screenshots/tasks.png)
+![Focus Mode](screenshots/focus-mode.png)
+![Dashboard](screenshots/dashboard.png)
+-->
+
+## Installation
+
+To build the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/my-daily-tasks.git
+   ```
+
+2. Open the project in Android Studio.
+
+3. Allow Gradle to sync and download the required dependencies.
+
+4. Connect an Android device or start an emulator.
+
+5. Build and run the application.
+
+You can also build a debug APK from the project root on Windows:
+
+```powershell
+.\gradlew.bat assembleDebug
+```
+
+The generated APK will be available in the app module's build outputs directory.
+
+## Project Structure
+
+The project follows an Android application structure. Its main components and directories can be explored directly from the repository.
+
+```text
+My-Daily-Tasks/
+│
+├── app/
+│   └── src/
+│       └── main/
+│           ├── java/
+│           ├── res/
+│           └── AndroidManifest.xml
+│
+├── gradle/
+│   └── wrapper/
+│
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+└── README.md
+```
+
+*Note: The actual directory and file names may differ depending on the project configuration.*
+
+## Technology
+
+This is an Android application project.
+
+For the exact language, libraries, Android SDK requirements, and build configuration, refer to the project files and Gradle configuration.
+
+## Development
+
+Contributions, suggestions, and bug reports are welcome.
+
+If you find a problem or have an idea for improvement, feel free to open an issue in the repository.
+
+Before submitting changes, please make sure the project builds successfully and that existing functionality continues to work.
+
+## Roadmap
+
+Potential areas for future improvement include:
+
+- Further improvements to reminder reliability.
+- Additional task organization options.
+- More detailed productivity statistics.
+- Improvements to focus sessions.
+- Additional customization options.
+- Performance and usability improvements.
+
+## Bug Reports and Feedback
+
+If you encounter a bug:
+
+1. Check whether the issue has already been reported.
+2. Open a new GitHub issue if it has not.
+3. Include the steps to reproduce the problem.
+4. Mention your Android version and device model.
+5. Attach screenshots or relevant logs when possible.
+
+## License
+
+No license has been specified yet.
+
+If you want others to use, modify, or distribute this project, choose and add an appropriate open-source license before publishing.
+
+## Acknowledgements
+
+Thank you to everyone who takes the time to explore the project, report issues, share feedback, or contribute improvements.
+
+---
+
+**My Daily Tasks** — Plan your day, manage your tasks, and stay focused.
